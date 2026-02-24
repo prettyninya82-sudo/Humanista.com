@@ -1,0 +1,161 @@
+/* ---------- General Page Setup ---------- */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f1ec;  /* soft scrapbook paper background */
+  font-family: Georgia, serif;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: #a7c7c5;
+  padding: 20px;
+  text-align: center;
+  border-radius: 0 0 25px 25px;
+}
+.paper {
+  animation: paperFloat 6s ease-in-out infinite;
+}
+
+@keyframes paperFloat {
+  0%   { transform: rotate(-1deg) translateY(0); }
+  50%  { transform: rotate(1deg) translateY(-5px); }
+  100% { transform: rotate(-1deg) translateY(0); }
+}
+.paper:hover,
+.content-card:hover {
+  transform: scale(1.02) rotate(0.5deg);
+  transition: 0.3s ease;
+}
+.scrap-img {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 #c4d6d4;
+  transform: rotate(-2deg);
+}
+
+.scrap-img:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+.title-box {
+  background-color: #6b8f8b;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+}
+
+.subtitle-box {
+  background-color: #d8e6e4;
+  padding: 6px 18px;
+  border-radius: 20px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #eef5f4;  /* soft cream for scrapbook paper */
+  padding: 30px;
+  border-radius: 25px;
+}
+
+/* ---------- Definition List ---------- */
+dl {
+  background-color: white;
+  border: 3px dashed #6b8f8b; /* visible scrapbook border */
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Scrollable HUMSS Info ---------- */
+.scrollable {
+  border: 3px dashed #6b8f8b;
+  height: 90px;
+  overflow: auto;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/* ---------- Scrapbook Section ---------- */
+.scrapbook {
+  background-color: #ffffff;  /* paper-like */
+  padding: 25px;
+  border-radius: 25px;
+  margin-top: 20px;
+  border: 3px dashed #6b8f8b; /* main scrapbook border */
+  box-shadow: 4px 4px 8px #c4d6d4; /* subtle depth */
+}
+
+/* Individual paper notes inside scrapbook */
+.paper {
+  border: 2px dashed #a7c7c5;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px 0;
+  background-color: #fff9f2; /* slightly different paper shade */
+  box-shadow: 2px 2px 6px #c4d6d4;
+}
+
+/* Tape on papers */
+.tape {
+  background-color: #f1e3a3;
+  width: 120px;
+  height: 22px;
+  margin: auto;
+  border-radius: 5px;
+}
+
+/* Scrap images */
+.scrap-img {
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 4px 4px 0 #c4d6d4;
+  display: block;
+  margin: 10px auto;
+}
+
+/* Floating images container */
+.scrapbook-container {
+  position: relative;
+  width: 100%;
+  height: 400px; /* adjust as needed */
+  overflow: hidden;
+  border: 3px dashed #6b8f8b;
+  border-radius: 20px;
+  background-color: #fffaf0; /* subtle paper color */
+}
+
+/* Floating images themselves */
+.float-img {
+  position: absolute;
+  border-radius: 15px;
+  box-shadow: 3px 3px 6px #c4d6d4;
+  cursor: grab;
+  transition: transform 20s linear; /* slow glide */
+}
+
+.float-img:hover {
+  transition: none; /* freeze when hovered */
+}
+
+/* Advisor, Pictures, Videos cards */
+.content-card {
+  background-color: #ffffff;
+  border: 3px dashed #6b8f8b;
+  border-radius: 25px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 4px 4px 8px #c4d6d4;
+}
+
+/* Center media inside cards */
+.content-card img,
+.content-card video {
+  display: block;
+  margin: 10px auto;
+  border-radius: 15px;
+}
